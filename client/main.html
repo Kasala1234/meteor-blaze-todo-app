@@ -1,0 +1,31 @@
+<head>
+  <title>Todo App with Categories & Drag-n-Drop</title>
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <h1>Todo List</h1>
+
+      <!-- New Task Form -->
+      <form class="new-task">
+        <input type="text" name="text" placeholder="Type to add new tasks" required />
+        
+        <select name="category">
+          <option value="Work">Work</option>
+          <option value="Personal">Personal</option>
+          <option value="Urgent">Urgent</option>
+        </select>
+
+        <button type="submit">Add Task</button>
+      </form>
+    </header>
+
+    <!-- Task List Container -->
+    <ul class="task-list">
+      {{#each tasks}}
+        {{> task}}
+      {{/each}}
+    </ul>
+  </div>
+</body>

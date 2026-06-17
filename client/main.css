@@ -1,0 +1,64 @@
+body {
+  font-family: sans-serif;
+  background-color: #f7f9fa;
+  padding: 20px;
+}
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.new-task {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.new-task input {
+  flex-grow: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.task-list {
+  padding: 0;
+  margin: 0;
+}
+.task-item {
+  list-style: none;
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  cursor: grab;
+  display: flex;
+  align-items: center;
+  background: #fff;
+  gap: 10px;
+}
+.task-item:active {
+  cursor: grabbing;
+}
+.delete {
+  background: none;
+  border: none;
+  color: #e74c3c;
+  font-size: 18px;
+  cursor: pointer;
+}
+.badge {
+  margin-left: auto;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: bold;
+  color: white;
+  text-transform: uppercase;
+}
+.Work { background-color: #3498db; }
+.Personal { background-color: #2ecc71; }
+.Urgent { background-color: #e74c3c; }
+.checked .text {
+  text-decoration: line-through;
+  color: #bbb;
+}
